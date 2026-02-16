@@ -31,7 +31,11 @@ public class Student {
             return "B";
         else if(mark > 70)
             return "C";
-        else
+        else if(mark > 60)
             return "D";
+        else if(mark > 50)
+            return "E";
+        else
+            return "F";
     }
 }
